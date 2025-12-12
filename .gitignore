@@ -1,0 +1,4 @@
+*.o
+server
+client
+cmd_compile.txt
